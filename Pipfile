@@ -1,0 +1,48 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+torch = "*"
+ipykernel = "*"
+langchain-ollama = "*"
+langchain-community = "*"
+scikit-learn = "*"
+flask = "*"
+langchain-openai = "*"
+groq = "*"
+langchain-groq = "*"
+gunicorn = "*"
+uvicorn = "*"
+pandas = "*"
+pymupdf = "*"
+tiktokapi = "*"
+pypdf = "*"
+rapidocr-onnxruntime = "*"
+pytesseract = "*"
+pillow = "*"
+beautifulsoup4 = "*"
+unstructured = "*"
+python-pptx = "*"
+docx2txt = "*"
+youtube-transcript-api = "*"
+faiss-cpu = "*"
+langchain = "*"
+langgraph = "*"
+more-itertools = "*"
+duckduckgo-search = "*"
+wikipedia = "*"
+xmltodict = "*"
+tavily-python = "*"
+python-dotenv = "*"
+cnos-connector = "*"
+mysql-connector-python = "*"
+pymysql = "*"
+matplotlib = "*"
+
+[dev-packages]
+langgraph = "*"
+
+[requires]
+python_version = "3.13"
