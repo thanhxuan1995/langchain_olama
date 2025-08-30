@@ -1,0 +1,2 @@
+1. Git repos: https://github.com/laxmimerit/Langchain-and-Ollama
+2. video: https://fpt-software.udemy.com/course/ollama-and-langchain/learn/lecture/47166389#overview

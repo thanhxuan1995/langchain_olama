@@ -1,0 +1,21 @@
+https://www.youtube.com/watch?v=HTbt71CCcyg 
+1. Langchain message using. 
+2. Langchain prompt using: ChatPromptTemplate.from_message([messages: ChatMessPromp])
+3. Langchain prompt using: ChatPromptTemplate([messages: ChatMessPrompt])
+4. Langchain prompt using: ChatPromptTemplate.from_template(str)
+5. RunablePassthough and RunableLambda
+6. RunableParallel
+7. Router. 
+8. Chain decorator: to tranform a funtion to act as a chain.
+9. Output parsing: String, CSV, JSON, Pydantic, Date time
+10. Chat message memory: SQL history, ChatMessHist
+11. Document loader and extract contain: (PDF, Web, PPT(x), CSV/excel, TXT, Youtube) && (prompt, Vetor database, pretrain model)
+12. Async: parallel vs Sync: sequence
+13. Vector store and retrieval: search vector by its similarity.
+14. Chat with document: 
+    Vector data prepare: Chunk text to paragrpah --> vector store 
+    Extract: load vector store--> Retrival top 10 paragraph --> MMR to search top 3 --> final LLM prompt
+15. Tool calling.
+16. Tool calling by agent_executor + react agent.
+17. Search tool available in langchain community + agent call: Tavily, Web, ....
+18. Text to SQL.

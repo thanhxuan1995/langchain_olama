@@ -1,0 +1,30 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+<<<<<<< HEAD
+torch = "*"
+ipykernel = "*"
+langchain-ollama = "*"
+python-dotenv = "*"
+langchain = "*"
+langchain-community = "*"
+=======
+langchain = "*"
+langchain-community = "*"
+python-dotenv = "*"
+langchain-openai = "*"
+flask = "*"
+requests = "*"
+>>>>>>> github/main
+
+[dev-packages]
+
+[requires]
+<<<<<<< HEAD
+python_version = "3.13"
+=======
+python_version = "3.12"
+>>>>>>> github/main
